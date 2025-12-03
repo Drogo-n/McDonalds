@@ -1,0 +1,12 @@
+.footer {
+  background-color: #b11913; /* vermelho escuro */
+  border-top: 3px solid #da291c;
+  color: #ffe799; /* amarelo claro para contraste */
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+.footer p {
+  margin: 0;
+}

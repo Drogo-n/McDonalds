@@ -1,0 +1,45 @@
+.about {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.about h1 {
+  font-size: 1.75rem;
+  margin: 0;
+  color: #da291c;
+}
+
+.about p {
+  margin: 0;
+  color: #374151;
+}
+
+.grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.card {
+  background-color: #fffaf0;
+  border-radius: 0.75rem;
+  border: 2px solid #ffc72c;
+  padding: 1.25rem 1.5rem;
+}
+
+.card h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  color: #b11913;
+}
+
+.card p {
+  margin: 0;
+  color: #4b5563;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

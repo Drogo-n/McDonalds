@@ -1,0 +1,45 @@
+.hero {
+  display: grid;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.heroText h1 {
+  margin: 0 0 0.75rem;
+  font-size: 2rem;
+  color: #da291c;
+}
+
+.heroText p {
+  margin: 0 0 1rem;
+  color: #374151;
+}
+
+.highlights {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin: 0;
+  color: #b45309; /* marrom dourado */
+}
+
+.highlights li + li {
+  margin-top: 0.25rem;
+}
+
+.featured {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.featured h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #b11913;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  }
+}
